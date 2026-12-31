@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PA2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #55a592;
+            color: white;
+            padding: 25px;
+            margin: 15px 20px 0;
+        }
+
+        nav {
+            background: #4495a0;
+            padding: 15px 25px;
+            margin: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+        }
+
+        nav a:hover {
+            color: rgba(242, 0, 255, 0.742);
+        }
+
+        .container {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #5555a5;
+            margin-bottom: 10px;
+        }
+
+        .courses {
+            display: flex;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .card {
+            background: white;
+            width: 33.33%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 15px;
+        }
+
+        .info h3 {
+            color: #5555a5;
+            margin-bottom: 10px;
+        }
+
+        .info p, .price {
+            margin-bottom: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: orange;
+            color: white;
+            padding: 9px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: darkorange;
+        }
+
+        footer {
+            background: #55a58e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 15px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .courses {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SkillRise</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+
+    <h2>Explore Online Courses</h2>
+    <p id="about">COz TheRe iS nO ResTricTioNs FoR LeaRnInG nEw sKilLs!!!!</p>
+
+    <div class="courses" id="courses">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Web Development">
+            <div class="info">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+                <div class="price">₹2,999</div>
+                <a href="#contact" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600" alt="Data Science">
+            <div class="info">
+                <h3>Data Science</h3>
+                <p>Learn data analysis and visualization.</p>
+                <div class="price">₹3,499</div>
+                <a href="#contact" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600" alt="Machine Learning">
+            <div class="info">
+                <h3>Machine Learning</h3>
+                <p>Explore AI and machine learning.</p>
+                <div class="price">₹4,999</div>
+                <a href="#contact" class="btn">Enroll Now</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer id="contact">
+    <h3>SkillRise - Online Learning Platform</h3>
+    <p>Learn Today, Succeed Tomorrow!</p>
+    <p>Email: info@skillrise.com</p>
+    <p>&copy; 2026 SkillRise. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
