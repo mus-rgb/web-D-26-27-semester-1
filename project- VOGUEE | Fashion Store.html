@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VOGUEÉ | Fashion Store</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #faf8f5;
+            color: #292522;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #292522;
+            margin: 12px;
+        }
+
+        .hero {
+            background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400");
+            background-size: cover;
+            background-position: center;
+            padding: 100px 30px;
+        }
+
+        .hero-content {
+            background-color: #faf8f5;
+            padding: 30px;
+            width: 300px;
+        }
+
+        .hero h1 {
+            font-size: 35px;
+        }
+
+        .hero a {
+            background-color: #292522;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 28px;
+        }
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .category {
+            width: 250px;
+        }
+
+        .category img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background-color: white;
+            width: 220px;
+            padding-bottom: 15px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            font-size: 17px;
+        }
+
+        .price {
+            color: #8c684d;
+            font-weight: bold;
+        }
+
+        .product a {
+            color: #292522;
+        }
+
+        .promotion {
+            background-color: #e9dfd4;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .promotion a {
+            background-color: #292522;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+        }
+
+        .about {
+            padding: 40px;
+            text-align: center;
+            line-height: 1.8;
+            font-family: Goergia, serif;
+            font-size: 17px;
+        }
+
+        footer {
+            background-color: #292522;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">VOGUEÉ</div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#categories">CATEGORIES</a>
+            <a href="#products">SHOP</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p>THE NEW COLLECTION 2027</p>
+
+            <h1>DISCOVER YOUR OWN STYLE</h1>
+
+            <p>Fashion that speaks before you do.</p>
+
+            <a href="#products">SHOP NOW</a>
+        </div>
+
+    </section>
+
+    <section class="section" id="categories">
+
+        <h2>SHOP BY CATEGORY</h2>
+
+        <p>Find your style. Explore our collections.</p>
+
+        <div class="categories">
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600">
+                <h3>WOMEN</h3>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600">
+                <h3>NEW ARRIVALS</h3>
+            </div>
+
+            <div class="category">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600">
+                <h3>ACCESSORIES</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="products">
+
+        <h2>OUR BESTSELLERS</h2>
+
+        <p>Pieces you'll love wearing.</p>
+
+        <div class="products">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600">
+                <h3>Elegant Summer Dress</h3>
+                <p class="price">₹1,499</p>
+                <a href="#contact">VIEW PRODUCT</a>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1548624149-f3c5e2b1c4a9?w=600">
+                <h3>Classic Casual Outfit</h3>
+                <p class="price">₹1,899</p>
+                <a href="#contact">VIEW PRODUCT</a>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600">
+                <h3>Everyday Handbag</h3>
+                <p class="price">₹999</p>
+                <a href="#contact">VIEW PRODUCT</a>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600">
+                <h3>Street Style Collection</h3>
+                <p class="price">₹2,199</p>
+                <a href="#contact">VIEW PRODUCT</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="promotion">
+
+        <h2>STYLE THAT DEFINES YOU</h2>
+
+        <p>Explore the latest trends and refresh your wardrobe.</p>
+
+        <a href="#products">EXPLORE COLLECTION</a>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>ABOUT VOGUEÉ</h2>
+
+        <p>
+            VOGUEÉ is where elegance meets modern fashion. We bring you thoughtfully
+            curated styles, timeless designs and effortless sophistication. Discover
+            fashion that reflects your personality and makes every moment a little
+            more beautiful.
+        </p>
+
+    </section>
+
+    <footer id="contact">
+
+        <h2>VOGUEÉ</h2>
+
+        <p>Fashion made simple. Style made personal.</p>
+
+        <a href="#home">HOME</a>
+        <a href="#products">SHOP</a>
+        <a href="#about">ABOUT</a>
+
+        <p>© 2027 VOGUEÉ. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
